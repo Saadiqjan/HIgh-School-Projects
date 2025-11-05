@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SourceFile>C:/ICS4/Assignments/PASS2/ParticleProject_Base/ParticleProject/Content/Fonts/HUDFont.spritefont</SourceFile>
+  <SourceTime>2023-10-17T21:08:57.9004692-04:00</SourceTime>
+  <DestFile>C:/ICS4/Assignments/PASS2/ParticleProject_Base/ParticleProject/bin/Debug/Content/Fonts/HUDFont.xnb</DestFile>
+  <DestTime>2023-10-26T12:10:21.204873-04:00</DestTime>
+  <Importer>FontDescriptionImporter</Importer>
+  <ImporterTime>2023-10-26T12:08:48.7945365-04:00</ImporterTime>
+  <Processor>FontDescriptionProcessor</Processor>
+  <ProcessorTime>2023-10-26T12:08:48.7945365-04:00</ProcessorTime>
+  <Parameters>
+    <Key>PremultiplyAlpha</Key>
+    <Value>True</Value>
+  </Parameters>
+  <Parameters>
+    <Key>TextureFormat</Key>
+    <Value>Compressed</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>

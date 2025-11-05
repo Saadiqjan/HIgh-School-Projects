@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Audio/BGM/EntryOfTheGladiators.mp3</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Audio/BGM/MenuMusic.mp3</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Audio/BGM/RingMasterOverture.mp3</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Audio/SFX/ButtonClick.wav</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Audio/SFX/Splash.wav</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Fonts/MediumFont.spritefont</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Fonts/TextFont.spritefont</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Fonts/TitleFonts.spritefont</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Images/Backgrounds/CircusBG.png</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Images/Backgrounds/EndGameBG.jpg</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Images/Backgrounds/HighScoreBG.jpg</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Images/Backgrounds/MenuBG.png</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Images/Sprites/ball.png</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Images/Sprites/Blank.png</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Images/Sprites/BlueBucket.png</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Images/Sprites/BtnEasy.png</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Images/Sprites/BtnExit.png</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Images/Sprites/BtnHard.png</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Images/Sprites/BtnHighscores.png</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Images/Sprites/BtnMenu.png</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Images/Sprites/BtnResume.png</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Images/Sprites/GreenBucket.png</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Images/Sprites/NoWind.png</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Images/Sprites/PowerBar.jpg</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Images/Sprites/PowerMeter.png</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Images/Sprites/RedBucket.png</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Images/Sprites/Splash.png</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Images/Sprites/TrajectoryArrow4.png</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Images/Sprites/WindArrowLeft.png</File>
+    <File>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Images/Sprites/WindArrowRight.png</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>

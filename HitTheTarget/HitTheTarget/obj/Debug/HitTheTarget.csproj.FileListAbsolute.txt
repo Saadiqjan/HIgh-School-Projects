@@ -1,0 +1,34 @@
+C:\ICS3\Assignments\Portfolio\ShahsamandS_MP2\ShahsamandS_MP2\bin\Debug\ShahsamandS_MP2.exe.config
+C:\ICS3\Assignments\Portfolio\ShahsamandS_MP2\ShahsamandS_MP2\bin\Debug\ShahsamandS_MP2.exe
+C:\ICS3\Assignments\Portfolio\ShahsamandS_MP2\ShahsamandS_MP2\bin\Debug\ShahsamandS_MP2.pdb
+C:\ICS3\Assignments\Portfolio\ShahsamandS_MP2\ShahsamandS_MP2\bin\Debug\Animation2D.dll
+C:\ICS3\Assignments\Portfolio\ShahsamandS_MP2\ShahsamandS_MP2\bin\Debug\MonoGame.Framework.dll
+C:\ICS3\Assignments\Portfolio\ShahsamandS_MP2\ShahsamandS_MP2\bin\Debug\MonoGame.Framework.xml
+C:\ICS3\Assignments\Portfolio\ShahsamandS_MP2\ShahsamandS_MP2\obj\Debug\ShahsamandS_MP2.csproj.AssemblyReference.cache
+C:\ICS3\Assignments\Portfolio\ShahsamandS_MP2\ShahsamandS_MP2\obj\Debug\ShahsamandS_MP2.csproj.CoreCompileInputs.cache
+C:\ICS3\Assignments\Portfolio\ShahsamandS_MP2\ShahsamandS_MP2\obj\Debug\ShahsamandS_MP2.csproj.CopyComplete
+C:\ICS3\Assignments\Portfolio\ShahsamandS_MP2\ShahsamandS_MP2\obj\Debug\ShahsamandS_MP2.exe
+C:\ICS3\Assignments\Portfolio\ShahsamandS_MP2\ShahsamandS_MP2\obj\Debug\ShahsamandS_MP2.pdb
+C:\ICS3\Assignments\Portfolio\ShahsamandS_MP2\ShahsamandS_MP2\bin\Debug\Helper.dll
+C:\Users\saadi\Desktop\USB Backup\ICS3\Assignments\Portfolio\ShahsamandS_MP2\ShahsamandS_MP2\bin\Debug\ShahsamandS_MP2.exe.config
+C:\Users\saadi\Desktop\USB Backup\ICS3\Assignments\Portfolio\ShahsamandS_MP2\ShahsamandS_MP2\bin\Debug\ShahsamandS_MP2.exe
+C:\Users\saadi\Desktop\USB Backup\ICS3\Assignments\Portfolio\ShahsamandS_MP2\ShahsamandS_MP2\bin\Debug\ShahsamandS_MP2.pdb
+C:\Users\saadi\Desktop\USB Backup\ICS3\Assignments\Portfolio\ShahsamandS_MP2\ShahsamandS_MP2\bin\Debug\Animation2D.dll
+C:\Users\saadi\Desktop\USB Backup\ICS3\Assignments\Portfolio\ShahsamandS_MP2\ShahsamandS_MP2\bin\Debug\MonoGame.Framework.dll
+C:\Users\saadi\Desktop\USB Backup\ICS3\Assignments\Portfolio\ShahsamandS_MP2\ShahsamandS_MP2\bin\Debug\MonoGame.Framework.xml
+C:\Users\saadi\Desktop\USB Backup\ICS3\Assignments\Portfolio\ShahsamandS_MP2\ShahsamandS_MP2\obj\Debug\ShahsamandS_MP2.csproj.AssemblyReference.cache
+C:\Users\saadi\Desktop\USB Backup\ICS3\Assignments\Portfolio\ShahsamandS_MP2\ShahsamandS_MP2\obj\Debug\ShahsamandS_MP2.csproj.CoreCompileInputs.cache
+C:\Users\saadi\Desktop\USB Backup\ICS3\Assignments\Portfolio\ShahsamandS_MP2\ShahsamandS_MP2\obj\Debug\ShahsamandS_MP2.csproj.CopyComplete
+C:\Users\saadi\Desktop\USB Backup\ICS3\Assignments\Portfolio\ShahsamandS_MP2\ShahsamandS_MP2\obj\Debug\ShahsamandS_MP2.exe
+C:\Users\saadi\Desktop\USB Backup\ICS3\Assignments\Portfolio\ShahsamandS_MP2\ShahsamandS_MP2\obj\Debug\ShahsamandS_MP2.pdb
+C:\Users\saadi\Documents\GitHub\HIgh-School-Projects\HitTheTarget\HitTheTarget\bin\Debug\HitTheTarget.exe.config
+C:\Users\saadi\Documents\GitHub\HIgh-School-Projects\HitTheTarget\HitTheTarget\bin\Debug\HitTheTarget.exe
+C:\Users\saadi\Documents\GitHub\HIgh-School-Projects\HitTheTarget\HitTheTarget\bin\Debug\HitTheTarget.pdb
+C:\Users\saadi\Documents\GitHub\HIgh-School-Projects\HitTheTarget\HitTheTarget\bin\Debug\Animation2D.dll
+C:\Users\saadi\Documents\GitHub\HIgh-School-Projects\HitTheTarget\HitTheTarget\bin\Debug\MonoGame.Framework.dll
+C:\Users\saadi\Documents\GitHub\HIgh-School-Projects\HitTheTarget\HitTheTarget\bin\Debug\MonoGame.Framework.xml
+C:\Users\saadi\Documents\GitHub\HIgh-School-Projects\HitTheTarget\HitTheTarget\obj\Debug\HitTheTarget.csproj.AssemblyReference.cache
+C:\Users\saadi\Documents\GitHub\HIgh-School-Projects\HitTheTarget\HitTheTarget\obj\Debug\HitTheTarget.csproj.CoreCompileInputs.cache
+C:\Users\saadi\Documents\GitHub\HIgh-School-Projects\HitTheTarget\HitTheTarget\obj\Debug\HitTheTarget.csproj.CopyComplete
+C:\Users\saadi\Documents\GitHub\HIgh-School-Projects\HitTheTarget\HitTheTarget\obj\Debug\HitTheTarget.exe
+C:\Users\saadi\Documents\GitHub\HIgh-School-Projects\HitTheTarget\HitTheTarget\obj\Debug\HitTheTarget.pdb

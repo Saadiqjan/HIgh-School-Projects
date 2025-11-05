@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>C:/ICS4/Assignments/PASS2/ParticleProject_Base/ParticleProject/Content/Fonts/HUDFont.spritefont</File>
+    <File>C:/ICS4/Assignments/PASS2/ParticleProject_Base/ParticleProject/Content/Fonts/PopUpFont.spritefont</File>
+    <File>C:/ICS4/Assignments/PASS2/ParticleProject_Base/ParticleProject/Content/Images/Backgrounds/GrassBG.png</File>
+    <File>C:/ICS4/Assignments/PASS2/ParticleProject_Base/ParticleProject/Content/Images/Sprites/BlueBall.png</File>
+    <File>C:/ICS4/Assignments/PASS2/ParticleProject_Base/ParticleProject/Content/Images/Sprites/Box.png</File>
+    <File>C:/ICS4/Assignments/PASS2/ParticleProject_Base/ParticleProject/Content/Images/Sprites/Brick.png</File>
+    <File>C:/ICS4/Assignments/PASS2/ParticleProject_Base/ParticleProject/Content/Images/Sprites/Explode.png</File>
+    <File>C:/ICS4/Assignments/PASS2/ParticleProject_Base/ParticleProject/Content/Images/Sprites/Meteor.png</File>
+    <File>C:/ICS4/Assignments/PASS2/ParticleProject_Base/ParticleProject/Content/Images/Sprites/MeteorChunk.png</File>
+    <File>C:/ICS4/Assignments/PASS2/ParticleProject_Base/ParticleProject/Content/Images/Sprites/RedBall.png</File>
+    <File>C:/ICS4/Assignments/PASS2/ParticleProject_Base/ParticleProject/Content/Images/Sprites/Smoke.png</File>
+    <File>C:/ICS4/Assignments/PASS2/ParticleProject_Base/ParticleProject/Content/Images/Sprites/Smoke2.png</File>
+    <File>C:/ICS4/Assignments/PASS2/ParticleProject_Base/ParticleProject/Content/Images/Sprites/Star.png</File>
+    <File>C:/ICS4/Assignments/PASS2/ParticleProject_Base/ParticleProject/Content/Images/Sprites/WhiteBall.png</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>

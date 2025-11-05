@@ -1,0 +1,13 @@
+C:\ICS3\Assignments\PASS3\LastDaysOfSalvation\LastDaysOfSalvation\bin\Debug\LastDaysOfSalvation.exe.config
+C:\ICS3\Assignments\PASS3\LastDaysOfSalvation\LastDaysOfSalvation\bin\Debug\LastDaysOfSalvation.exe
+C:\ICS3\Assignments\PASS3\LastDaysOfSalvation\LastDaysOfSalvation\bin\Debug\LastDaysOfSalvation.pdb
+C:\ICS3\Assignments\PASS3\LastDaysOfSalvation\LastDaysOfSalvation\bin\Debug\Animation2D.dll
+C:\ICS3\Assignments\PASS3\LastDaysOfSalvation\LastDaysOfSalvation\bin\Debug\MonoGame.Framework.dll
+C:\ICS3\Assignments\PASS3\LastDaysOfSalvation\LastDaysOfSalvation\bin\Debug\MonoGame.Framework.xml
+C:\ICS3\Assignments\PASS3\LastDaysOfSalvation\LastDaysOfSalvation\obj\Debug\LastDaysOfSalvation.csproj.AssemblyReference.cache
+C:\ICS3\Assignments\PASS3\LastDaysOfSalvation\LastDaysOfSalvation\obj\Debug\LastDaysOfSalvation.csproj.CoreCompileInputs.cache
+C:\ICS3\Assignments\PASS3\LastDaysOfSalvation\LastDaysOfSalvation\obj\Debug\LastDaysOfSalvation.csproj.CopyComplete
+C:\ICS3\Assignments\PASS3\LastDaysOfSalvation\LastDaysOfSalvation\obj\Debug\LastDaysOfSalvation.exe
+C:\ICS3\Assignments\PASS3\LastDaysOfSalvation\LastDaysOfSalvation\obj\Debug\LastDaysOfSalvation.pdb
+C:\ICS3\Assignments\PASS3\LastDaysOfSalvation\LastDaysOfSalvation\bin\Debug\Helper.dll
+C:\ICS3\Assignments\PASS3\LastDaysOfSalvation\LastDaysOfSalvation\bin\Debug\Camera.dll

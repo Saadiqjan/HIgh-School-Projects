@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SourceFile>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/BGM/GameOverTheme.mp3</SourceFile>
+  <SourceTime>2022-12-19T21:36:57.5607987-05:00</SourceTime>
+  <DestFile>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/bin/Debug/Content/Audio/BGM/GameOverTheme.xnb</DestFile>
+  <DestTime>2022-12-19T21:43:09.2683903-05:00</DestTime>
+  <Importer>Mp3Importer</Importer>
+  <ImporterTime>2022-09-21T16:02:48.3973987-04:00</ImporterTime>
+  <Processor>SongProcessor</Processor>
+  <ProcessorTime>2022-09-21T16:02:48.3973987-04:00</ProcessorTime>
+  <Parameters>
+    <Key>Quality</Key>
+    <Value>Best</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput>
+    <string>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/bin/Debug/Content/Audio/BGM/GameOverTheme.ogg</string>
+  </BuildOutput>
+</PipelineBuildEvent>

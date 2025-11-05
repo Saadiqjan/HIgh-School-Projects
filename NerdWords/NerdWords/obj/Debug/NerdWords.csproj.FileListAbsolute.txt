@@ -1,0 +1,14 @@
+C:\Users\trevo\Desktop\DELETEME\ICS4\MP2\NerdWords\NerdWords\bin\Debug\NerdWords.exe.config
+C:\Users\trevo\Desktop\DELETEME\ICS4\MP2\NerdWords\NerdWords\bin\Debug\NerdWords.exe
+C:\Users\trevo\Desktop\DELETEME\ICS4\MP2\NerdWords\NerdWords\bin\Debug\NerdWords.pdb
+C:\Users\trevo\Desktop\DELETEME\ICS4\MP2\NerdWords\NerdWords\obj\Debug\NerdWords.csprojAssemblyReference.cache
+C:\Users\trevo\Desktop\DELETEME\ICS4\MP2\NerdWords\NerdWords\obj\Debug\NerdWords.csproj.CoreCompileInputs.cache
+C:\Users\trevo\Desktop\DELETEME\ICS4\MP2\NerdWords\NerdWords\obj\Debug\NerdWords.exe
+C:\Users\trevo\Desktop\DELETEME\ICS4\MP2\NerdWords\NerdWords\obj\Debug\NerdWords.pdb
+C:\ICS4\Assignments\Portfolio\NerdWords\NerdWords\bin\Debug\NerdWords.exe.config
+C:\ICS4\Assignments\Portfolio\NerdWords\NerdWords\bin\Debug\NerdWords.exe
+C:\ICS4\Assignments\Portfolio\NerdWords\NerdWords\bin\Debug\NerdWords.pdb
+C:\ICS4\Assignments\Portfolio\NerdWords\NerdWords\obj\Debug\NerdWords.csproj.AssemblyReference.cache
+C:\ICS4\Assignments\Portfolio\NerdWords\NerdWords\obj\Debug\NerdWords.csproj.CoreCompileInputs.cache
+C:\ICS4\Assignments\Portfolio\NerdWords\NerdWords\obj\Debug\NerdWords.exe
+C:\ICS4\Assignments\Portfolio\NerdWords\NerdWords\obj\Debug\NerdWords.pdb

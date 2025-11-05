@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Animation/BossIdle.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Animation/BossThrow.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Animation/Cat.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Animation/Explosion.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Animation/Gunner_Black_Death.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Animation/Gunner_Black_Idle.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Animation/Gunner_Black_Jump.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Animation/Gunner_Black_Run.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Animation/IceCreamSplat.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Animation/Jeep.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Animation/shop_anim.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Animation/SignMonsterDeath.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Animation/SignMonsterWalk.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/BGM/BattleTheme.mp3</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/BGM/BossTheme.mp3</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/BGM/ForestTheme.mp3</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/BGM/GameOverTheme.mp3</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/BGM/MenuTheme.mp3</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/SFX/22LR Single WAV.wav</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/SFX/556 Single WAV.wav</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/SFX/762x39 Single WAV.wav</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/SFX/762x54r Single WAV.wav</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/SFX/completion_1_sean.wav</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/SFX/damage_8_sean.wav</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/SFX/death_9_sean.wav</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/SFX/DoorOpen.wav</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/SFX/Explosion.wav</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/SFX/ItemGet.wav</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/SFX/JeepIgnition.wav</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/SFX/Jump.wav</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/SFX/SFX_UI_Confirm.wav</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/SFX/SFX_UI_Equip.wav</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/SFX/SFX_UI_Exit.wav</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/SFX/SFX_UI_MenuSelections.wav</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/SFX/SFX_UI_Pause.wav</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/SFX/SFX_UI_Resume.wav</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/SFX/SFX_UI_Saved.wav</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/SFX/SFX_UI_Shop.wav</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Fonts/HudFont.spritefont</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Fonts/ShopFont.spritefont</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Fonts/TitleFont.spritefont</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Backgrounds/1.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Backgrounds/2.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Backgrounds/3.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Backgrounds/4.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Backgrounds/5.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Backgrounds/6.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Backgrounds/7.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Backgrounds/8.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Backgrounds/background_layer_1.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Backgrounds/background_layer_2.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Backgrounds/background_layer_3.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Backgrounds/Home_BG.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Backgrounds/ShopBg.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/BackBtn1.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/BackBtn2.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/Bar2.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/Bed.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/Boarder1.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/BuyBtn1.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/BuyBtn2.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/ContinueBtn1.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/ContinueBtn2.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/Door.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/Door2.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/ExitBtn1.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/ExitBtn2.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/ForestGround.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/Gem.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/HealthBar.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/HealthMeter.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/Home.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/Honeybadger.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/IceCream.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/InstructionsBtn1.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/InstructionsBtn2.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/keyboard_32.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/keyboard_33.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/keyboard_70.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/keyboard_72.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/keyboard_73.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/M1911.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/MenuBtn1.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/MenuBtn2.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/MenuTitle.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/MP-133.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/MP5.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/NewGameBtn1.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/NewGameBtn2.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/Pause Title.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/Platform.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/ResumeBtn1.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/ResumeBtn2.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/Rope.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/Save1Btn1.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/Save1Btn2.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/Save2Btn1.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/Save2Btn2.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/Save3Btn1.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/Save3Btn2.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/SelectBtn1.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/SelectBtn2.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/SelectedBtn.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/SellBtn1.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/SellBtn2.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/SpongeBullet.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/UpgradeBtn1.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/UpgradeBtn2.png</File>
+    <File>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Images/Sprites/Wood.png</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>

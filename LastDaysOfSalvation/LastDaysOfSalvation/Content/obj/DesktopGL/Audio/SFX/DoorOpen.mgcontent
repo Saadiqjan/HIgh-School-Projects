@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SourceFile>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/Content/Audio/SFX/DoorOpen.wav</SourceFile>
+  <SourceTime>2022-12-28T19:29:35.3382574-05:00</SourceTime>
+  <DestFile>C:/ICS3/Assignments/PASS3/LastDaysOfSalvation/LastDaysOfSalvation/bin/Debug/Content/Audio/SFX/DoorOpen.xnb</DestFile>
+  <DestTime>2023-01-04T15:14:37.366823-05:00</DestTime>
+  <Importer>WavImporter</Importer>
+  <ImporterTime>2022-09-21T16:02:48.3973987-04:00</ImporterTime>
+  <Processor>SoundEffectProcessor</Processor>
+  <ProcessorTime>2022-09-21T16:02:48.3973987-04:00</ProcessorTime>
+  <Parameters>
+    <Key>Quality</Key>
+    <Value>Best</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>

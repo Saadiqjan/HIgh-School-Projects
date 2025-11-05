@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Animations/TargetBroke.png</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Animations/TargetHit.png</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Audio/Music/MusicBG.mp3</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Audio/SFX/CratePickup.wav</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Audio/SFX/Thwung.wav</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Audio/SFX/WoodCrack.wav</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Fonts/File.spritefont</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Images/Backgrounds/MenuBG.jpg</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Images/Sprites/AmmoCrate.png</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Images/Sprites/ArrowAmmo.png</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Images/Sprites/BackBtn1.png</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Images/Sprites/BackBtn2.png</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Images/Sprites/ExitBtn1.png</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Images/Sprites/ExitBtn2.png</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Images/Sprites/GameOver.png</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Images/Sprites/GoBtn1.png</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Images/Sprites/GoBtn2.png</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Images/Sprites/Health.png</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Images/Sprites/Instructions.png</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Images/Sprites/InstructionsBtn1.png</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Images/Sprites/InstructionsBtn2.png</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Images/Sprites/menuBtn1.png</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Images/Sprites/menuBtn2.png</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Images/Sprites/MenuTitle.png</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Images/Sprites/PauseTitle.png</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Images/Sprites/PlayBtn1.png</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Images/Sprites/PlayBtn2.png</File>
+    <File>C:/ICS3/Assignments/Portfolio/ShahsamandS_MP2/ShahsamandS_MP2/Content/Images/Sprites/Target.png</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File>Fonts/ScoreFont.spritefont</File>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>

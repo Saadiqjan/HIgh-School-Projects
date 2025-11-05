@@ -1,0 +1,14 @@
+C:\ICS4\Assignments\PASS1\ShahsamandSPass1\ShahsamandSPass1\bin\Debug\ShahsamandSPass1.exe.config
+C:\ICS4\Assignments\PASS1\ShahsamandSPass1\ShahsamandSPass1\bin\Debug\ShahsamandSPass1.exe
+C:\ICS4\Assignments\PASS1\ShahsamandSPass1\ShahsamandSPass1\bin\Debug\ShahsamandSPass1.pdb
+C:\ICS4\Assignments\PASS1\ShahsamandSPass1\ShahsamandSPass1\obj\Debug\ShahsamandSPass1.csproj.AssemblyReference.cache
+C:\ICS4\Assignments\PASS1\ShahsamandSPass1\ShahsamandSPass1\obj\Debug\ShahsamandSPass1.csproj.CoreCompileInputs.cache
+C:\ICS4\Assignments\PASS1\ShahsamandSPass1\ShahsamandSPass1\obj\Debug\ShahsamandSPass1.exe
+C:\ICS4\Assignments\PASS1\ShahsamandSPass1\ShahsamandSPass1\obj\Debug\ShahsamandSPass1.pdb
+C:\Users\saadi\Documents\GitHub\HIgh-School-Projects\ShahsamandSPass1\ShahsamandSPass1\bin\Debug\ShahsamandSPass1.exe.config
+C:\Users\saadi\Documents\GitHub\HIgh-School-Projects\ShahsamandSPass1\ShahsamandSPass1\bin\Debug\ShahsamandSPass1.exe
+C:\Users\saadi\Documents\GitHub\HIgh-School-Projects\ShahsamandSPass1\ShahsamandSPass1\bin\Debug\ShahsamandSPass1.pdb
+C:\Users\saadi\Documents\GitHub\HIgh-School-Projects\ShahsamandSPass1\ShahsamandSPass1\obj\Debug\ShahsamandSPass1.csproj.AssemblyReference.cache
+C:\Users\saadi\Documents\GitHub\HIgh-School-Projects\ShahsamandSPass1\ShahsamandSPass1\obj\Debug\ShahsamandSPass1.csproj.CoreCompileInputs.cache
+C:\Users\saadi\Documents\GitHub\HIgh-School-Projects\ShahsamandSPass1\ShahsamandSPass1\obj\Debug\ShahsamandSPass1.exe
+C:\Users\saadi\Documents\GitHub\HIgh-School-Projects\ShahsamandSPass1\ShahsamandSPass1\obj\Debug\ShahsamandSPass1.pdb

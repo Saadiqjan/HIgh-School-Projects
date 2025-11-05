@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SourceFile>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/Content/Audio/BGM/RingMasterOverture.mp3</SourceFile>
+  <SourceTime>2022-11-25T22:42:04.124628-05:00</SourceTime>
+  <DestFile>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/bin/Debug/Content/Audio/BGM/RingMasterOverture.xnb</DestFile>
+  <DestTime>2022-11-25T22:45:32.0808384-05:00</DestTime>
+  <Importer>Mp3Importer</Importer>
+  <ImporterTime>2022-09-21T16:02:48.3973987-04:00</ImporterTime>
+  <Processor>SongProcessor</Processor>
+  <ProcessorTime>2022-09-21T16:02:48.3973987-04:00</ProcessorTime>
+  <Parameters>
+    <Key>Quality</Key>
+    <Value>Best</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput>
+    <string>C:/ICS3/Assignments/PASS2/TheBozoShow/TheBozoShow/bin/Debug/Content/Audio/BGM/RingMasterOverture.ogg</string>
+  </BuildOutput>
+</PipelineBuildEvent>
